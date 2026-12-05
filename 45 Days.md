@@ -38,5 +38,10 @@ Holiday
 God this wedding season's gonna waste so much of time.
 ## **Day 10 — 25 November 2026 (Wednesday)**
 - Introduction to automation testing course by great learning
-
+## **Day 11 — 5 December 2026 (Sunday)**
+- WIFI networking
+- GPS Maps work flow
+- Manual Testing complete : linkedin profile for manual testing remote job
+                            List of skills of manual testing
+                            Apply all saved testing jobs
 
