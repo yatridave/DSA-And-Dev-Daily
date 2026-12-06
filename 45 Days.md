@@ -44,4 +44,5 @@ God this wedding season's gonna waste so much of time.
 - Manual Testing complete : linkedin profile for manual testing remote job
                             List of skills of manual testing
                             Apply all saved testing jobs
+- satellite work flow 
 
